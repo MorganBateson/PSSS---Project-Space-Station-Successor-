@@ -1,4 +1,5 @@
-# PSSS---Project-Space-Station-Successor-
+# PSSS - Project Space Station Successor
+
 A game based on the C64 game Project Space Station 
 
 Copyright © 2026 Morgan Bateson. All rights reserved.
